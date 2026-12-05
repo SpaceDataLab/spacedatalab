@@ -59,7 +59,7 @@ jobs:
       - name: abi3 wheel, CPython 3.11+
         uses: PyO3/maturin-action@v1
         with:
-          maturin-version: "1.15.0"
+          maturin-version: "1.16.0"
           working-directory: crates/spacedatalab-python
           target: ${{ matrix.target }}
           manylinux: ${{ matrix.manylinux }}
@@ -67,7 +67,7 @@ jobs:
       - name: abi3t wheel, free-threaded CPython 3.15t
         uses: PyO3/maturin-action@v1
         with:
-          maturin-version: "1.15.0"
+          maturin-version: "1.16.0"
           working-directory: crates/spacedatalab-python
           target: ${{ matrix.target }}
           manylinux: ${{ matrix.manylinux }}
@@ -134,7 +134,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: PyO3/maturin-action@v1
         with:
-          maturin-version: "1.15.0"
+          maturin-version: "1.16.0"
           working-directory: crates/spacedatalab-python
           command: sdist
           args: -o dist
