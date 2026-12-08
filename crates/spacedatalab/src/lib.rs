@@ -8,15 +8,15 @@
 //!
 //! ```toml
 //! [dependencies]
-//! spacedatalab = { version = "0.2", features = ["gnss", "estimation"] }
+//! spacedatalab = { version = "0.4", features = ["gnss", "estimation"] }
 //! ```
 //!
 //! The features are `astro`, `astrometry`, `autodiff`, `constellation`, `control`, `coverage`,
 //! `earthvision`, `elements`, `ephemeris`, `estimation`, `geomagnetism`, `geometry`, `gnss`, `grid`,
-//! `ionosphere`, `ndm`, `propagation`, `sensors`, `signal`, `slr` and `vision`; `full` turns on all
-//! of them, and `onnx` adds ONNX inference to `earthvision`. A module compiles exactly the code its
-//! crate does: depending on `spacelab-gnss` directly is the same build, with one more version to keep
-//! in step.
+//! `ionosphere`, `ndm`, `propagation`, `scenario`, `sensors`, `signal`, `slr` and `vision`; `full`
+//! turns on all of them, and `onnx` adds ONNX inference to `earthvision`. A module compiles exactly
+//! the code its crate does: depending on `spacelab-gnss` directly is the same build, with one more
+//! version to keep in step.
 //!
 //! ```
 //! let iss = spacedatalab::sgp4::Satellite::from_tle(
@@ -65,6 +65,8 @@ pub use spacelab_ionosphere as ionosphere;
 pub use spacelab_ndm as ndm;
 #[cfg(feature = "propagation")]
 pub use spacelab_propagation as propagation;
+#[cfg(feature = "scenario")]
+pub use spacelab_scenario as scenario;
 #[cfg(feature = "sensors")]
 pub use spacelab_sensors as sensors;
 #[cfg(feature = "signal")]

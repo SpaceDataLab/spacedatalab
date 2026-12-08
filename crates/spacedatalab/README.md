@@ -25,10 +25,11 @@ let state = iss.propagate_minutes(90.0)?;
 
 The features are `astro`, `astrometry`, `autodiff`, `constellation`, `control`, `coverage`,
 `earthvision`, `elements`, `ephemeris`, `estimation`, `geomagnetism`, `geometry`, `gnss`, `grid`,
-`ionosphere`, `ndm`, `propagation`, `sensors`, `signal`, `slr` and `vision`; `full` turns on all of
-them, and `onnx` adds ONNX inference to `earthvision`. Feature `gnss` adds the module `gnss`, which is
-the crate [`spacelab-gnss`](https://docs.rs/spacelab-gnss), and so on. Each crate is verified in the
-[spacelab verification ledger](https://github.com/SpaceDataLab/spacelab/blob/main/docs/verification.md).
+`ionosphere`, `ndm`, `propagation`, `scenario`, `sensors`, `signal`, `slr` and `vision`; `full`
+turns on all of them, and `onnx` adds ONNX inference to `earthvision`. Feature `gnss` adds the
+module `gnss`, which is the crate [`spacelab-gnss`](https://docs.rs/spacelab-gnss), and so on. Each
+crate is verified in the [spacelab verification
+ledger](https://github.com/SpaceDataLab/spacelab/blob/main/docs/verification.md).
 
 ## Licence
 
