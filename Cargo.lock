@@ -94,9 +94,9 @@ checksum = "3ded4057c258ba199e2d26386d3af3780957ecaee6c4ef4041c6b4b8b97c0b06"
 
 [[package]]
 name = "borsh"
-version = "1.8.1"
+version = "1.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "553c5d846a6ba5150c65e3b1b8ec073bcf1abc20f9b7220de384a4443ea4e20a"
+checksum = "8a1f4a482976d8fcdf7c3077aace5d52caadd1a736cd79dbceeb339a934c6706"
 dependencies = [
  "borsh-derive",
  "bytes",
@@ -105,9 +105,9 @@ dependencies = [
 
 [[package]]
 name = "borsh-derive"
-version = "1.8.1"
+version = "1.9.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "12cdfe656708a01f89b451a7d36466e6fe6c414de0aa18fc54f864f6f9ca9f56"
+checksum = "b1a69e8200f49ed7aa75b19107fae0a78aaf87356cb2383f959e4933a22f44c5"
 dependencies = [
  "once_cell",
  "proc-macro-crate",
@@ -427,9 +427,9 @@ dependencies = [
 
 [[package]]
 name = "getrandom"
-version = "0.4.3"
+version = "0.4.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
+checksum = "5f75376cdd048a779756122d303fbc591883b726d51683b0d6f681990d188f3f"
 dependencies = [
  "cfg-if",
  "js-sys",
@@ -686,9 +686,9 @@ dependencies = [
 
 [[package]]
 name = "memchr"
-version = "2.8.3"
+version = "2.8.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cf8baf1c55e62ffcace7a9f06f4bd9cd3f0c4beb022d3b367256b91b87513d98"
+checksum = "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36"
 
 [[package]]
 name = "memmap2"
@@ -1037,9 +1037,9 @@ dependencies = [
 
 [[package]]
 name = "r-efi"
-version = "6.0.0"
+version = "7.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
+checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
 
 [[package]]
 name = "rand"
@@ -1201,9 +1201,9 @@ dependencies = [
 
 [[package]]
 name = "serde_json"
-version = "1.0.154"
+version = "1.0.157"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e7e9cc8b1b85264074fbcc02a88680c4096b1e47df8f739dceb03bf482f04bd6"
+checksum = "debc07d7854b58dfc9e9b75c1ed833dbc8fa7e5a1458fc0c7e33d217567eb9cc"
 dependencies = [
  "itoa",
  "memchr",
@@ -1289,7 +1289,7 @@ checksum = "d22c969bc4a6b2f5049b8dec2ead6e608b7edd62f0d8e709a1846680a294ae7a"
 
 [[package]]
 name = "spacedatalab"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "spacelab",
  "spacelab-astro",
@@ -1319,7 +1319,7 @@ dependencies = [
 
 [[package]]
 name = "spacedatalab-python"
-version = "0.4.0"
+version = "0.4.1"
 dependencies = [
  "pyo3",
  "spacelab-python",
@@ -1327,9 +1327,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4b0c9e6d15c1542d440b930979e7a882a2b08fb2a9692481ebf30f997e76ba65"
+checksum = "717359aa9a4eb130532267701ce0d4cc3591b886ca43970a0beb594b3c120912"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1344,9 +1344,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-astro"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d0decf73704bb532f7b68c83fcde5443b7822731253f4987ab37d90e442c4c07"
+checksum = "5cad6af39fc19f62bdcd060eb1332854e27c012b7c68766ab07fcbf81aa6f27e"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1354,9 +1354,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-astrometry"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8af1014180be1a3bc1a5a1fc42710b32e7465a443d51ebaa5da17176c58b1c87"
+checksum = "69c4ff682817aae75fb9f782a5954ba7dffbe9e2a3698a71f26e9a67036007c2"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1365,18 +1365,18 @@ dependencies = [
 
 [[package]]
 name = "spacelab-autodiff"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "237b3e3833e60adbe8164a0cf09b28ead22042b5cfc4929bd96d94b4298049ad"
+checksum = "48638549f189c2bfb6eb273f4a84264eae5c6ceb04c7e3d4e02547a24ccb2bb5"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "spacelab-constellation"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0c05149a4de694cd1f20b598ed2c5c25638d80fff56cfaa36090f1e4e63cf48a"
+checksum = "8bf779d419b5b867a9f5732c33a7629e0b1315bda1f5a9bc46997421730e230d"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1385,9 +1385,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-control"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cd68e7d816d1d58af338c7746be0a981106f65362ee20826806608520ca53011"
+checksum = "9a7b37cf16b68e6296cbd70609818b23069f928fd86dd4d577d58d2efb36d4d6"
 dependencies = [
  "libm",
  "spacelab-propagation",
@@ -1395,18 +1395,18 @@ dependencies = [
 
 [[package]]
 name = "spacelab-core"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "257adf02dc635c16c72adb3d24c74eeea7cdaa1def5a7093907cae8f67aac3a2"
+checksum = "af736f2faf59f79e3271cb3dcbc6dab3dd261ff3d1a08e55d963f129bbc7ec77"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "spacelab-coverage"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9cea1517aebf9db5f3731b97a7dc75b814859d64a030109a598757f2f742aedb"
+checksum = "723ca00dede945f6ca5fec93da94e85b01bf17e11ab400be6823a70f66a703f1"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1415,9 +1415,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-earth"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8611d208c2e5e1376111c1216eeb00a2f8eac7cfe26f89f5364849861eabd07e"
+checksum = "34ed4e4d880edd65164dfaf33423e23b4a4af2f0348b9e3c33f56bab49f7989d"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1426,9 +1426,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-earthvision"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "94a55928a245363c219da78a5626cf1bc643ee1609fe6a6a797375d447ae8734"
+checksum = "b7f4f4e2152503f9ed4e3e43dbb77f153d7be8b7a291e7a6ba8a830d8b1182db"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1437,9 +1437,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-elements"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d859558ff7c67459c2e9163b59adb27e3c04ba43cc8213a84c62fa6e787bafbc"
+checksum = "441d988bd223c9e7c2e95c4a6d122c9a8680a4e8b1f8a83c8002d555b0e0e77d"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1447,18 +1447,18 @@ dependencies = [
 
 [[package]]
 name = "spacelab-eop"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "99c889d84025623da63ae2dc4573cd2a105c54bb1c979b1a7c585c0e5fe96f18"
+checksum = "ea9e9c91c6af0e442d92a5347fcedc289f08556e44272d158eedf3d9666c44e2"
 dependencies = [
  "spacelab-core",
 ]
 
 [[package]]
 name = "spacelab-ephemeris"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f8f5fd8029bd1a5f1f2b7b601d86363bbea7d9343bc5aae7518944b4bb4d8eba"
+checksum = "544b2275fdc7f824b2acc181698fe70c15837f33dfc23c9ebd7febd861c4c706"
 dependencies = [
  "anise",
  "spacelab-core",
@@ -1467,9 +1467,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-estimation"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "75103a06aedf66b352d973dec13964c2993a6d6b1245dd3162dceef46db714f7"
+checksum = "7c53c0d1734fd2bdcdc3b67abf3aee98424e5c66f0269667229f5b0161745a42"
 dependencies = [
  "libm",
  "spacelab-autodiff",
@@ -1477,9 +1477,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-fa"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "cd045bb9edd576b946f419c33189afacc763fa56f7fa124ccf99fe6c4a89bc8c"
+checksum = "5956a91a48a99379e7161b65ae1ebff2dbcf8b28cb6e274a80ea7fc33a744676"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1487,9 +1487,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-frames"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6d7e260e96c3f0744d6da4dfd19b480b92fd90ce1a38f42c60512de3de3c3b2d"
+checksum = "7ba70f79dc39e4918ffd67b02885b555498e325dd9e615278c82759d8ab1a691"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1498,27 +1498,27 @@ dependencies = [
 
 [[package]]
 name = "spacelab-geomagnetism"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ba8c7c1dbebf599cadbbd320926914b49b455eddc03eecd98c92d49587ba1db0"
+checksum = "a6765cedf89fc7ad846529c90a7e0bda4fbe0fe9cf02b4bc10c5938cf4bccbe1"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "spacelab-geometry"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "543eee3f67d06df647db50f93e77edc5dc6ee332fcb9ad15fd098fbbff168ba9"
+checksum = "ebe61bf050f2ab698cec919adfddf0fa1a0516ce703efc77f336387e0dd851f4"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "spacelab-gnss"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ac9f90f5c087d689caea53e2f9d0e52d13a04ee2eff627ee403fa4f806411af2"
+checksum = "31767c68ad5b86d0172fef8b361a01e1d7073dbbb538cf05f8f6ce5f4c9d2498"
 dependencies = [
  "libm",
  "spacelab-autodiff",
@@ -1528,9 +1528,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-grid"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2bdd69d6b91e02972c5cab5b9818010bcbbd3aaceb48fb6a9f8829ab2203ff0e"
+checksum = "8046b18db972620b8a7d26b05feba444f2efb52d3979ba83df0284f4c8f77ed8"
 dependencies = [
  "h3o",
  "spacelab-core",
@@ -1540,27 +1540,27 @@ dependencies = [
 
 [[package]]
 name = "spacelab-ionosphere"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "512d610741b849478d69fb60d4b05289ec484c39c62e410e71e62a5fda537fd6"
+checksum = "497982212ba05e1200cb014f44826c1b3965757af686a1933c8c45c757e9331a"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "spacelab-ndm"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "39d23d035d5a510099c2c7e2c8b4d2d6b3085a43e1b964317e136c38ad22593e"
+checksum = "bedf1e670acbc4c842641b5764e1a7114f2f2a514bb30c1c161b1768afc65fe5"
 dependencies = [
  "spacelab-core",
 ]
 
 [[package]]
 name = "spacelab-propagation"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "114cec707ed66a3636da2b52ecdb3d9e65af98c516131ec1c6a6e443667121f4"
+checksum = "1af528149c7e8ca9871ac5cc47bff403f324775cc7262f009d2b0a1ab0201abd"
 dependencies = [
  "libm",
  "spacelab-autodiff",
@@ -1573,9 +1573,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-python"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "81d51da492efc698cc0d473197b1beeed06e988edc02fa725f3eab8400138431"
+checksum = "62100d30cbd956979c1d78227b239b9040fac07ee69dca69915711d23ca83847"
 dependencies = [
  "pyo3",
  "spacelab",
@@ -1606,9 +1606,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-scenario"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "195c990481dac1076447da2734842e2014dc67c1655d87b9930407f3a6846b3d"
+checksum = "745eb2d4fbdf1f5da9f7ef710369419fb821377cff050982855d44512b797268"
 dependencies = [
  "spacelab",
  "spacelab-constellation",
@@ -1624,9 +1624,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-sensors"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2e1a98f142947e4f5738bc84ac639ed414130d9c230ad91b79f03df5b10d4ddc"
+checksum = "2b4925de5407ec398e5d0e9a4a62dfa74cd1efaca3a863629d0d3d44f19d8e07"
 dependencies = [
  "libm",
  "spacelab-core",
@@ -1634,9 +1634,9 @@ dependencies = [
 
 [[package]]
 name = "spacelab-sgp4"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "edab6fb85b4c1b9f5fc691c2597db93c4b6e0a7ff6fd0abf5042a40f5e313276"
+checksum = "741c638c20d0e20c95c40cc1db35ebf5a73662e9ad3dcf1c514764f03d294274"
 dependencies = [
  "sgp4",
  "spacelab-core",
@@ -1646,27 +1646,27 @@ dependencies = [
 
 [[package]]
 name = "spacelab-signal"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "54008002bf7a9869bdb9bdb70f6be01b43438ab7bd8178cf0b1548e0a8558aa0"
+checksum = "6d09f495ace06bec7cc4ad5266f52e53632d5e04327a32f95aead53f67c035fc"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "spacelab-slr"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8380b57700dfb9cead52b5821d283e4b15c296951cd9766eb8809242c6709dac"
+checksum = "80a58a6beb699bf77ada2340f3a58ee24e6bbf31ec7498ace7017aa281015558"
 dependencies = [
  "libm",
 ]
 
 [[package]]
 name = "spacelab-vision"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "82c0a4ce6868e3422b54a36ef6b211818b459cbfa77623d6e2c4aa559a808d1c"
+checksum = "5db2655a3f4ce579fa7347d059c4f70367fbe2fb8213e64636eb12f0711fb091"
 dependencies = [
  "libm",
  "tract-onnx",
